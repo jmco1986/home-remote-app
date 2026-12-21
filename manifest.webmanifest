@@ -1,10 +1,10 @@
 {
-  "name": "Home Remote",
-  "short_name": "Remote",
+  "name": "Little Lisburn",
+  "short_name": "Lisburn",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0f1115",
-  "theme_color": "#0f1115",
+  "background_color": "#E6DED2",
+  "theme_color": "#E6DED2",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }

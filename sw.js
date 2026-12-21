@@ -1,5 +1,5 @@
 // App-shell cache so the remote opens instantly. Device calls always go to the network.
-const CACHE = "home-remote-v1";
+const CACHE = "home-remote-v2";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
